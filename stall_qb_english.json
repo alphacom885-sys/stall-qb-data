@@ -1,0 +1,3881 @@
+[
+  {
+    "q": "near a pedestrian crossing when the pedestrians are waiting to cross the road you should",
+    "opts": [
+      "sound horn and proceed",
+      "slow down sound horn and pass",
+      "stop the vehicle and wait till the pedestrians cross the road and then proceed"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "stop",
+      "no parking",
+      "hospital ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are approaching a narrow bridge another vehicle is about to enter the bridge from opposite side you should",
+    "opts": [
+      "increase the speed and try to cross the bridge as fast as possible",
+      "put on the head light and pass the bridge",
+      "wait till the other vehicle crosses the bridge and then proceed"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "keep left",
+      "there is no road to the left",
+      "compulsory turn left"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when a vehicle is involved in an accident causinginjury to any person",
+    "opts": [
+      "take the vehicle to the nearest police station and report the accident",
+      "stop the vehicle and report to the police station",
+      "take all reasonable steps to secure medical attention to the injured and report to the nearestpolice station within 24 hours"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "give way",
+      "hospital ahead",
+      "traffic island ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "on a road designated as one way",
+    "opts": [
+      "parking is prohibited",
+      "overtaking is prohibited",
+      "should not drive in reverse gear"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "no entry",
+      "one way",
+      "speed limit ends"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you can overtake a vehicle in front",
+    "opts": [
+      "through the right side of that vehicle",
+      "through the left side",
+      "through the left side if the road is wide"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "right turn prohibited",
+      "sharp curve to the right",
+      "uturn prohibited"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when a vehicle approaches an unguarded railway level crossing before crossing it the driver shall",
+    "opts": [
+      "stop the vehicle on the left side of the road get down from the vehicle go to the railway track and ensure that no train or trolley is coming from either side",
+      "sound horn and cross the track as fast as possible",
+      "wait till the train passes"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "pedestrian crossing",
+      "pedestrians may enter",
+      "pedestrians prohibited"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "how can you distinguish a transport vehicle",
+    "opts": [
+      "by looking at the tyre size",
+      "by colour of the vehicle",
+      "by looking at the number plate of the vehicle"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "keep right side",
+      "parking on the right allowed",
+      "compulsory turn to right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "validity of learners licence",
+    "opts": [
+      "till the driving licence is obtained",
+      "6 months",
+      "30 days"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "u turn prohibited",
+      "right turn prohibited",
+      "overtaking through left prohibited"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "in a road without footpath the pedestrians",
+    "opts": [
+      "should walk on the left side of the road",
+      "should walk on the right side of the road",
+      "may walk on either side of the road"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "horn prohibited",
+      "compulsory sound horn",
+      "may sound horn"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "free passage should be given to the following types of vehicles",
+    "opts": [
+      "police vehicles",
+      "ambulance and fire service vehicles",
+      "express super express buses"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "roads on both sides in front",
+      "narrow bridge ahead",
+      "narrow road ahead"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "vehicles proceeding from opposite direction should be allowed to pass through",
+    "opts": [
+      "your right side",
+      "your left side",
+      "the convenient side"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "first aid post",
+      "resting place",
+      "hospital"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "driver of a vehicle may overtake",
+    "opts": [
+      "while driving down hill",
+      "if the road is sufficiently wide",
+      "when the driver of the vehicle in front shows the signal to overtake"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "first aid post",
+      "resting place",
+      "hospital"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "driver of a motor vehicle shall drive through",
+    "opts": [
+      "the right side of the road",
+      "the left side of the road",
+      "the center of the road"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "hospital",
+      "resting place",
+      "first aid post"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when a vehicle is parked on the road side during night",
+    "opts": [
+      "the vehicle should be locked",
+      "the person having licence to drive such a vehicle should be in the drivers seat",
+      "the park light shall remain lit"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "road closed",
+      "no parking",
+      "end of speed restriction"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "fog lamps are used",
+    "opts": [
+      "during night",
+      "when there is mist",
+      "when the opposite vehicle is not using dim light"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "narrow road ahead",
+      "narrow bridge ahead",
+      "roads on both sides ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "zebra lines are meant for",
+    "opts": [
+      "stopping vehicle",
+      "pedestrians crossing",
+      "for giving preference to vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "railway station near",
+      "level crossing unguarded",
+      "level crossing guarded"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when an ambulance is approaching",
+    "opts": [
+      "allow passage if there are no vehicles from front side",
+      "no preference need be given",
+      "the driver shall allow free passage by drawing to the side of the road"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "entry through right side prohibited",
+      "entry through left prohibited",
+      "overtaking prohibited"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "red traffic light indicates",
+    "opts": [
+      "vehicle can proceed with caution",
+      "stop the vehicle",
+      "slow down"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "cross road",
+      "no entry",
+      "hospital"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "parking a vehicle in front of entrance to hospital",
+    "opts": [
+      "proper",
+      "improper",
+      "proper if no parking sign is not provided"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "restriction ends",
+      "no entry",
+      "no overtaking"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "where the slippery road sign is seen on the road the driver shall",
+    "opts": [
+      "reduce the speed by changing the gear",
+      "apply brake",
+      "proceed in the same speed"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "may turn to left",
+      "compulsory go ahead or turn left",
+      "side road left"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "overtaking is prohibited in following circumstances",
+    "opts": [
+      "when it is likely to cause inconvenience or danger to other traffic",
+      "when the vehicle in front is reducing speed",
+      "during night"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "sound horn compulsory",
+      "sound horn continuously",
+      "horn prohibited"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "overtaking when approaching a bend",
+    "opts": [
+      "is permissible",
+      "not permissible",
+      "is permissible with care"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "road to the right in front",
+      "compulsory turn right",
+      "turn to right prohibited"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "drunken driving",
+    "opts": [
+      "allowed in private vehicles",
+      "allowed during night time",
+      "prohibited in all vehicles"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "end of restriction",
+      "do not stop",
+      "no parking"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "use of horn prohibited",
+    "opts": [
+      "mosque church and temple",
+      "near hospital courts of law",
+      "near police station"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "go straight",
+      "oneway",
+      "prohibited in both direction"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "rear view mirror is used",
+    "opts": [
+      "for seeing face",
+      "for watching the traffic approaching from behind",
+      "for seeing the back seat passenger"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "no entry for motor vehicles",
+      "no entry for cars and motor cycles",
+      "entry allowed for cars and motor vehicles"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "boarding in and alighting from a vehicle while in motion",
+    "opts": [
+      "permitted in bus",
+      "permitted in autorikshaw",
+      "prohibited in all vehicles"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "trucks prohibited",
+      "bus prohibited",
+      "heavy vehicles prohibited"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "parking is permitted",
+    "opts": [
+      "in turnings",
+      "on foot paths",
+      "where parking is not prohibited"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "bullock cart prohibited",
+      "cycle prohibited",
+      "all vehicles prohibited"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when fuel is filled in a vehicle",
+    "opts": [
+      "shall not check air pressure",
+      "shall not smoke",
+      "shall not use any light of the vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "students prohibited",
+      "pedestrians permitted",
+      "pedestrians prohibited"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "mobile phones shall not be used",
+    "opts": [
+      "in government offices",
+      "in police stations",
+      "while driving a vehicle"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "overtaking prohibited through the right side",
+      "turn left",
+      "left turn prohibited"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "overtaking is prohibited",
+    "opts": [
+      "when the road ahead is not clearly visible",
+      "when the road ahead is wide enough",
+      "when the road center is marked with white broken lines"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "drive the vehicle not exceeding 50 kmhr",
+      "drive the vehicle at 50 kmhr",
+      "drive the vehicle exceeding 50kmhr"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the pedestrians shall not cross the road at sharp bends or very near to a stopped vehicle why",
+    "opts": [
+      "inconvenience to other vehicles",
+      "inconvenience to other road users",
+      "drivers of other vehicles coming at a distance may not see persons crossing the road"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "speed limit 2kmhr",
+      "no entry for vehicles having more than 2 meters width",
+      "no entry for vehicles having more than 2 meters height"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "records of a private vehicle are",
+    "opts": [
+      "registration certificate gcr insurance certificate",
+      "registration certificate insurance certificate tax token driving licence",
+      "registration certificate permit trip sheet"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "entry only for vehicles with height above 35 meters",
+      "entry only for vehicles with width above 35 meters",
+      "entry for vehicles having height not exceeding 35 meters"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while turning to a road to the left of the road in which you are going you should",
+    "opts": [
+      "show the left turn signal drive to the center and turn to the left",
+      "sound horn and turn to the left",
+      "show the left turn signal keep to the left side of the road and turn to the left"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "stop",
+      "no stopping or standing",
+      "junction"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "validity of pucc pollution under control certificate",
+    "opts": [
+      "6 months",
+      "one year",
+      "two years"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "no entry",
+      "ahead only",
+      "entry in both direction"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while you are driving with the head light in high beam during night a vehicle approaches from opposite direction you will",
+    "opts": [
+      "proceed keeping to the left",
+      "put the head light in dim and bright alternatively several times",
+      "dim the head light till the vehicle passes"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "compulsory ahead or turn right",
+      "compulsory ahead or turn left",
+      "side road ahead"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the driver of a vehicle extends his right arm with the palm downward and moves the arm upward and downward several timesyou will understandthat",
+    "opts": [
+      "he is turning to the left",
+      "he is slowing down the vehicle",
+      "allowing to overtake"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "stop on the left side",
+      "compulsory keep left",
+      "turn left"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "minimum age for getting a licence to drive motor cycle without gear",
+    "opts": [
+      "18 years",
+      "21 years",
+      "16 years"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "right ascend",
+      "right hand curve",
+      "keep right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when you see the traffic sign school you should",
+    "opts": [
+      "stop the vehicle sound horn and proceed",
+      "slow down and proceed with caution",
+      "sound horn continuously and proceed"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "left hand curve",
+      "left ascend",
+      "keep left"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while turning to the left the driver of a two wheeler shall",
+    "opts": [
+      "extend his left hand towards left",
+      "not show hand signal",
+      "show left turn signal with his right hand"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "right hair pin bend",
+      "right ascend and descend",
+      "right descend"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal while taking uturn",
+    "opts": [
+      "left turn signal",
+      "right turn signal",
+      "slow down signal"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "left descend",
+      "left hair pin bend",
+      "keep left"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the driver of a vehicle shall not take uturn",
+    "opts": [
+      "in a road where there is no traffic restrictions",
+      "in a busy road",
+      "when there are vehicles passing through the left"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "right reverse bend",
+      "left reverse bend",
+      "turn right and go ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "one time tax for a new car is for",
+    "opts": [
+      "till the registration of the vehicle is cancelled",
+      "15 years",
+      "5 years"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "right reverse bend",
+      "left reverse bend",
+      "turn left and go ahead"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "before overtaking a vehicle it should be ensured that",
+    "opts": [
+      "no vehicle is approaching from behind",
+      "the road ahead is clearly visible and it is safe to overtake",
+      "the vehicle in front is turning left"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "side road left",
+      "speed limit",
+      "axle weight limit"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "number of persons can be carried in the cabin of a goods carriage",
+    "opts": [
+      "5 persons",
+      "sufficient persons for loading and unloading the goods",
+      "as many persons as recorded in the registration certificate"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "turn right",
+      "side road right",
+      "keep right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when your vehicle is being overtaken you should",
+    "opts": [
+      "stop your vehicle and let the vehicle to overtake",
+      "increase the speed of your vehicle",
+      "not obstruct the other vehicle from over taking"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "major road ahead",
+      "cross road ahead",
+      "narrow road ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "a place where parking is prohibited",
+    "opts": [
+      "in front of a parked vehicle",
+      "on oneway road",
+      "on footpath"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "turn right",
+      "turn left",
+      "round about"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the hand brake is to be used",
+    "opts": [
+      "to reduce the speed",
+      "to apply sudden brake",
+      "to park a vehicle"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "narrow road ahead",
+      "dangerous dip",
+      "ferry"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "more than two persons on a two wheeler is",
+    "opts": [
+      "allowed in unavoidable circumstances",
+      "violation of law",
+      "allowed when the traffic is less"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "guarded level cross",
+      "unguarded level cross",
+      "barrier ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you want to overtake a vehicle near a hospital you will",
+    "opts": [
+      "blow the horn continuously",
+      "not blow horn",
+      "blow the horn only intermittently"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "yinter section left",
+      "yinter section right",
+      "side road left"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "using unregistered vehicle in public place is",
+    "opts": [
+      "illegal",
+      "legal",
+      "legal if there is urgency"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "yinter section left",
+      "yinter section right",
+      "side road right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "minimum age for obtaining driving licence for transport vehicles",
+    "opts": [
+      "25 years",
+      "18 years",
+      "20 years"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "turn left",
+      "turn right",
+      "yinter section"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "overtaking is prohibited in the following case",
+    "opts": [
+      "state highway",
+      "panchayath roads",
+      "narrow bridge"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the following sign represents",
+    "opts": [
+      "road to the right in front",
+      "there are roads ahead and to the right",
+      "compulsory go ahead or turn to right"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "if a person in charge of an animal apprehending that the animal may become unmanageable request to stop a vehicle",
+    "opts": [
+      "the driver shall stop the vehicle",
+      "the driver shall proceed blowing the horns",
+      "the driver shall reduce the speed"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "slippery road",
+      "gravel road",
+      "no entry for motor car"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "parking prohibited in the following case",
+    "opts": [
+      "road side",
+      "where parking is permitted",
+      "near traffic light"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "loose gravel",
+      "slippery road",
+      "no entry for motor car"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "over speeding",
+    "opts": [
+      "is an offence leading to suspension or cancellation of driving licence",
+      "is an offence leading to punishment by fine only",
+      "is not an offence"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "cycle crossing",
+      "cycle crossing prohibited",
+      "no entry for cycles"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when school buses are stopped for picking up or setting down students",
+    "opts": [
+      "blow horn and proceed",
+      "proceed slowly and cautiously since there is chance of students suddenly crossing the road",
+      "no special care is required"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "cattle prohibited",
+      "possibility of cattle on road",
+      "vehicles carrying cattle prohibited"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when a blind person crosses the road holding white cane",
+    "opts": [
+      "the driver of a vehicle shall consider the white cane as a traffic sign to stop the vehicle",
+      "blow the horn and proceed",
+      "slow down and proceed with caution"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "school ahead",
+      "pedestrians crossing",
+      "pedestrians crossing prohibited"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when a motor vehicle is involved in an accident",
+    "opts": [
+      "shall report to the nearest police station within 24 hours",
+      "shall report to the nearest police station within 12 hours",
+      "shall report to the nearest police station within 48 hours"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "men at work",
+      "children playing",
+      "pedestrian crossing"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when any property of a third party is damaged due to an accident",
+    "opts": [
+      "driver shall report to the nearest police station within 24 hours",
+      "driver shall report to the nearest police station within 7 days",
+      "need not report to any police station"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "rough road",
+      "slippery road",
+      "falling rocks"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when the vehicle behind has begun to over take our vehicle",
+    "opts": [
+      "we shall not overtake another vehicle",
+      "we can over take another vehicle",
+      "we can overtake another vehicle blowing horn"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "bridge ahead",
+      "ferry",
+      "refreshment stall ahead"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the driver of the vehicle in front has not given signal for over taking",
+    "opts": [
+      "we can overtake",
+      "we shall not overtake",
+      "we can overtake blowing horn"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "steep ascend",
+      "steep descend",
+      "slippery road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when our vehicle is being over taken",
+    "opts": [
+      "we shall not increase speed",
+      "we can increase speed",
+      "we can increase speed with due care"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "steep ascend",
+      "steep descend",
+      "slippery road"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "parking is prohibited in the following place",
+    "opts": [
+      "entrance of hospital",
+      "left side of the road",
+      "market area"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "narrow road ahead",
+      "yintersection",
+      "road widens ahead"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "parking is prohibited in the following place",
+    "opts": [
+      "blocking a fire hydrant",
+      "near a public well",
+      "left side of the road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "drainage in middle",
+      "bridge ahead",
+      "gap in median"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "to carry pillion rider on a motor cycle",
+    "opts": [
+      "the vehicle shall be provided with foot rest hand grip and sari guard",
+      "the vehicle shall be provided with side car",
+      "vehicle shall be provided with rear view mirror"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "hump or rough road",
+      "zigzag road",
+      "ghat road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "smoking while driving public service vehicle",
+    "opts": [
+      "can attract suspension of driving licence",
+      "can attract fine only",
+      "none of the above"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "barrier ahead",
+      "railway cross ahead",
+      "weighbridge ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "abandoning vehicle in a public place causing in convenience to others or passengers",
+    "opts": [
+      "the driving licence is liable to be suspended or cancelled",
+      "only fine is attracted",
+      "none of the above"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "no thorough side road",
+      "left turn",
+      "bridge ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "abandoning a transport vehicle as a mark of protest or agitation or any kind of strike in a public place or in any other place causing obstruction or inconvenience to the public or passengers or other users of such places",
+    "opts": [
+      "the driving licence is liable to be suspended or cancelled",
+      "only fine is attracted",
+      "legitimate right of driver"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "ferry ahead",
+      "main road ahead",
+      "no thorough road"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "carrying overload in goods carriages",
+    "opts": [
+      "legally not punishable",
+      "only fine is attracted",
+      "can attract suspension or cancellation of driving licence"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "parking prohibited",
+      "parking both sides",
+      "police aid post"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the driver of a taxi refusing the offer for journey for the reason that the distance is short",
+    "opts": [
+      "can attract suspension cancellation of driving licence",
+      "only fine is attracted",
+      "none of the above"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "parking lot scooters and motor cycles",
+      "scooters and motor cycles prohibited",
+      "scooters and motor cycles repairing"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when you reach an intersection where there is no signal light or police man you will",
+    "opts": [
+      "give way to traffic approaching the intersection from other roads",
+      "give proper signal sound the horn and proceed",
+      "give way to the traffic approaching the intersection on your right side and proceed after giving necessary signals"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "no entry for private cars",
+      "parking lot taxis",
+      "parking for police vehicles"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while you are approaching an intersection where the yellow signal light is blinking you should",
+    "opts": [
+      "as there is no restriction proceed at the same speed",
+      "stop the vehicle and wait for the green light to appear",
+      "slow down the vehicle and proceed only after ensuring that it is safe to do so"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the sign represents",
+    "opts": [
+      "petrol pump",
+      "parking lot autorikshaws",
+      "autorikshaw parking prohibited"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "where the road is marked with continuous yellow line the vehicle should",
+    "opts": [
+      "not touch or cross the yellow line",
+      "allow to overtake only through the right side of yellow line",
+      "cross the line only when overtaking a vehicle in front"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "request to stop the vehicle coming behind",
+      "intends to turn right",
+      "request to stop the vehicle from opposite direction"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while you are driving on gradient roads you should",
+    "opts": [
+      "give precedence to the vehicles coming down the hill",
+      "give precedence to the vehicles going up the hill",
+      "give precedence to the vehicles carrying heavy load"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "intends to turn left",
+      "intends to turn right",
+      "request to stop all other vehicles"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the driver of a tractor shall not carry",
+    "opts": [
+      "any person other than the driver",
+      "more than three persons other than the driver",
+      "more than two persons including the driver"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "intends to turn right",
+      "request to stop the vehicle coming from opposite direction",
+      "intends to slow down the vehicle"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while a vehicle entering a main road from a branch road the driver shall give preference",
+    "opts": [
+      "to the vehicles coming from the left",
+      "to the vehicles coming from the right",
+      "to all vehicles proceeding along the main road"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "intends to go straight",
+      "intends to stop the vehicle",
+      "intends to turn right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you can overtake a vehicle through the left side if",
+    "opts": [
+      "the driver of that vehicle indicates his intention to turn right and proceeds to the center of the road",
+      "there is sufficient space on the left side",
+      "that vehicle moves slowly"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "request to stop the vehicle from behind",
+      "request to pass the vehicle from behind",
+      "request to stop the vehicle from front"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "what is tailgating",
+    "opts": [
+      "driving too close behind a vehicle in a dangerousmanner",
+      "keeping safe distance from the vehicle ahead regulating the speed proportionately",
+      "keeping a distance of atleast 7 metres from the vehicle ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "request to pass the vehicles coming from the left",
+      "request to pass the vehicle coming in opposite direction",
+      "request to stop the vehicle from behind and front"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a vehicle can be seized by authorised officers if",
+    "opts": [
+      "the vehicle is not covered by a valid registration or permit",
+      "the vehicle is not covered by a valid insurance",
+      "the vehicle exceeds the speed limit"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the signal represents",
+    "opts": [
+      "request to stop the vehicle from front",
+      "request to stop the vehicle from behind",
+      "request to pass the vehicle from front"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "type of horn permitted",
+    "opts": [
+      "air horn",
+      "multitoned horn",
+      "electric horn"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "road on which driving in reverse gear is prohibited",
+    "opts": [
+      "oneway road",
+      "steep descending road",
+      "steep ascending road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "if drunken driving is detected the driver is liable to be punished with",
+    "opts": [
+      "imprisonment which may extent to 6 months or rs2000 as fine or both",
+      "imprisonment which may extent to 1 year or fine up to rs4000 or both",
+      "2 years rigorous imprisonment"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you hold a learners licence for motor cycle",
+    "opts": [
+      "you will drive when the traffic is less",
+      "you will drive the vehicle only when an instructor holding driving licence to drive motor cycle accompanies",
+      "you will not carry any other person on the motor cycle except for the purpose of getting instructions from an instructor who holds a valid driving licence to drive motor cycle"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when the yellow light at an intersection appear on the signal light the driver of a approaching vehicle should",
+    "opts": [
+      "ensure safety and drive away",
+      "slow down to stop",
+      "sound horn and proceed"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "all motor vehicles must be covered by",
+    "opts": [
+      "life insurance",
+      "third party insurance",
+      "comprehensive insurance"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "minimum distance to be kept from the vehicle going in front",
+    "opts": [
+      "10 meter",
+      "5 meter",
+      "safe distance according to speed"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the number of passengers permitted to be taken in private vehicle is recorded in the",
+    "opts": [
+      "registration certificate",
+      "tax token",
+      "permit"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "overtaking is prohibited when",
+    "opts": [
+      "the road is marked with broken center line in white colour",
+      "the road is marked with continuous center line in yellow colour",
+      "vehicle is driven on a steep hill"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "if the road is marked with broken white lines you",
+    "opts": [
+      "shall not change track",
+      "can change track if required",
+      "shall stop the vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "blinking red traffic light means",
+    "opts": [
+      "stop the vehicle till green light glows",
+      "stop the vehicle and proceed if safe",
+      "reduce speed and proceed"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permitted speed of a motor car on national high way in the state",
+    "opts": [
+      "60 kmhour",
+      "70 kmhour",
+      "80 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "what is defensive driving",
+    "opts": [
+      "driving cautiously anticipating violation of trafficrules and road signs both by drivers and other road users",
+      "driving with sole aim of reaching the destination with no regards to road signs",
+      "driving on the assumption that other road users will be cautious about their safety"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "what is meant by stop line",
+    "opts": [
+      "a line with 5 centimeters width in white or yellowcolour at the approach of road junction or pedestrian crossing",
+      "a line drawn through the center of the road in yellow colour",
+      "a broken white line through the center of the road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "before starting the engine of a vehicle",
+    "opts": [
+      "check radiator water level and engine oil level",
+      "check head light",
+      "check brake"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of a motor cycle",
+    "opts": [
+      "no limit",
+      "50 kmhr",
+      "60 kmhr"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the only vehicle which is permitted to be driven at a speed exceeding 60 kmhr",
+    "opts": [
+      "motor cycle",
+      "motor car",
+      "stage carriage"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of a motor car near educational institution",
+    "opts": [
+      "40 kmhour",
+      "25 kmhour",
+      "30 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permitted speed of trucks on national high way in the state",
+    "opts": [
+      "50 kmhour",
+      "60 kmhour",
+      "70 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of a two wheeler near educational institution",
+    "opts": [
+      "25 kmhour",
+      "30 kmhour",
+      "40 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "projection of load upto one metre 100 cms towards back is permitted",
+    "opts": [
+      "in tractor",
+      "in stationwagon",
+      "in goods carriages"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when lorries are loaded",
+    "opts": [
+      "the load can be projected to both sides within 30 cm",
+      "the load shall not project on both sides",
+      "the load can be projected to both sides within 50 cm"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum length of load that can be projected from the rear part of a goods carriage",
+    "opts": [
+      "150 cm",
+      "100 cm",
+      "120 cm"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of heavy motor vehicles in the cities",
+    "opts": [
+      "35 kmhr",
+      "45 kmhr",
+      "60 kmhr"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum distance allowed between towing and towed vehicles",
+    "opts": [
+      "15 meters",
+      "5 meters",
+      "10 meters"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of a motor cycle in cities",
+    "opts": [
+      "40 kmhour",
+      "30 kmhour",
+      "50 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are driving on a twolane street vehicle in front of you is moving very slowly and the road ahead is clear for overtaking you should",
+    "opts": [
+      "pass the vehicle from the left hand side",
+      "pass the vehicle from the right hand side",
+      "pass the vehicle from any convenient side"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum speed permitted for vehicles towing another vehicle",
+    "opts": [
+      "20 kmhour",
+      "24 kmhour",
+      "32 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "motor vehicle which is not permitted to drive in ghat roads at a speed of more than 30 kmh",
+    "opts": [
+      "heavy passenger vehicle",
+      "motor car",
+      "autorickshaw"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "circumstances in which a motor cycle can be driven at the speed of 60 kmhour",
+    "opts": [
+      "during night",
+      "during day time",
+      "under no circumstances"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the maximum speed permitted for motor cycles in city during night time",
+    "opts": [
+      "25kmhr",
+      "30 kmhr",
+      "40 kmhr"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permitted weight that can be carried on a goods carriage",
+    "opts": [
+      "no limit",
+      "allowed as per permit",
+      "10 ton"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the minimum fine for over loading in goods carriage",
+    "opts": [
+      "rs 1000",
+      "rs 2000",
+      "rs 3000"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of an autorickshaw near educational inistitution",
+    "opts": [
+      "35 kmhour",
+      "25 kmhour",
+      "20 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of a light motor vehicle near educational institution",
+    "opts": [
+      "45 kmhour",
+      "35 kmhour",
+      "25 kmhour"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum permissible speed of motor car on ghat roads",
+    "opts": [
+      "40 kmhour",
+      "30 kmhour",
+      "20 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of motor cycle on ghat roads",
+    "opts": [
+      "30 kmhour",
+      "35 kmhour",
+      "40 kmhour"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum permissible speed of an autorickshaw",
+    "opts": [
+      "50 kmhr",
+      "30 kmhr",
+      "40 kmhr"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum permissible speed of a light motor vehicle",
+    "opts": [
+      "60 kmhr",
+      "70 kmhr",
+      "no limit"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of a medium motorvehicle",
+    "opts": [
+      "80 kmhr",
+      "65 kmhr",
+      "70 kmhr"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "according to section 112 of the motor vehicles act 1988",
+    "opts": [
+      "speed limit shall not be exceeded",
+      "shall not drive after consuming alcohol",
+      "shall not use vehicle on road without paying tax"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "section 113 of the motor vehicle act 1988 stipulates that the driver should not drive a vehicle",
+    "opts": [
+      "after consuming alcohol",
+      "exceeding the speed limit",
+      "exceeding the weight permitted to carry"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum speed allowed to vehicles passing a procession",
+    "opts": [
+      "15 kmhr",
+      "25 kmhr",
+      "35 kmhr"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the height limit of load on goods vehicle from ground level",
+    "opts": [
+      "38 meters",
+      "3 meters",
+      "no limit"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of heavy motor vehicle near education inistitution",
+    "opts": [
+      "35 kmhour",
+      "25 kmhour",
+      "15 kmhour"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum permissible speed of heavy passenger motor vehicle near educational institution",
+    "opts": [
+      "35 kmhour",
+      "25 kmhour",
+      "15 kmhour"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "according to section 129 of motor vehicle act 1988 a person driving a motor cycle shall",
+    "opts": [
+      "wear jerkins",
+      "wear helmet",
+      "wear shoes"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of a medium motor vehicle near educational institution",
+    "opts": [
+      "15 kmhour",
+      "25 kmhour",
+      "35 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of autorickshaws on ghat road",
+    "opts": [
+      "30 kmhour",
+      "40 kmhour",
+      "20 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of heavy motor vehicles on ghat roads",
+    "opts": [
+      "35 kmhour",
+      "25 kmhour",
+      "15 kmhour"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "maximum permissible speed of autorikshaw in cites and municipal towns",
+    "opts": [
+      "40 kmhr",
+      "30 kmhr",
+      "20 cm"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of heavy motor vehicles",
+    "opts": [
+      "70 kmhr",
+      "65 kmhr",
+      "50 kmhr"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "maximum permissible speed of medium motor vehicles on ghat roads",
+    "opts": [
+      "45 kmhour",
+      "35 kmhour",
+      "25 kmhour"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you wish to take u turn at an intersection controlled by a traffic light you should",
+    "opts": [
+      "drive to another intersection that has no traffic light",
+      "wait until the light turns green before making the u turn",
+      "make the u turn if there is a policeman at the intersection"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "zigzag driving is",
+    "opts": [
+      "dangerous to twowheelers only",
+      "dangerous to all at all times",
+      "dangerous to fourwheelers vehicles"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are on a long downhill slope what should you do to help control the speed of your vehicle",
+    "opts": [
+      "change to low gear",
+      "stop the engine",
+      "select neutral"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "to supervise a learner driver you must",
+    "opts": [
+      "be an approved driving instructor",
+      "hold a driving licence",
+      "hold a learners licence"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while on a round about",
+    "opts": [
+      "traffic entering has right of way",
+      "traffic existing has right of way",
+      "traffic on the roundabout has right of way"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "it is essential to wear a helmet while driving a twowheeler because",
+    "opts": [
+      "it is for your individual safety",
+      "otherwise you will be caught by the traffic police",
+      "it is necessary for uniformity on the road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when you shall sound the horn of your vehicle",
+    "opts": [
+      "to give you right of way",
+      "to warn other drivers of your presence",
+      "to attract a friends attention"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are behind a bus that has stopped to pickup or drop off passengers you should",
+    "opts": [
+      "wait behind patiently",
+      "overtake from the left",
+      "overtake from the pedestrians"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are overtaking a car at night you must ensure that",
+    "opts": [
+      "you do not dazzle other road users",
+      "you flash headlamps before overtaking",
+      "your rear fog lights are switched on"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the middle lane is for",
+    "opts": [
+      "overtaking",
+      "two wheelers",
+      "traffic at 40 kmh"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a flashing yellow signal is used when",
+    "opts": [
+      "traffic lights arent working",
+      "you should slow down proceed with caution",
+      "men are at work"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you stop for pedestrians waiting to cross at a zebra crossing they do not start to cross what should you do",
+    "opts": [
+      "sound your horn",
+      "be patient and wait",
+      "drive on"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are allowed to park",
+    "opts": [
+      "on a footpath",
+      "at top of a hill",
+      "neither of these two alternatives"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a high beam in foggy conditions",
+    "opts": [
+      "is good because you can see more",
+      "is bad because it reflects back and can dazzle",
+      "make sure others can see you"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "dipping your lights is necessary when",
+    "opts": [
+      "you want to overtake",
+      "it is foggy",
+      "following a vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when approaching a crossing where you are to go straight",
+    "opts": [
+      "change lanes to the right lane",
+      "change lanes at least 50 mts ahead to the middle lane",
+      "change lanes to the middle lane at the crossing"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are driving a vehicle comes up quickly behind flashing head lamps you should",
+    "opts": [
+      "accelerate to maintain gap behind you",
+      "touch the breaks to show your brake lights",
+      "allow the vehicle to over take if safe"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when must you use a dipped high beam headlight during the day",
+    "opts": [
+      "in poor visibility and highways",
+      "on country roads",
+      "along narrow streets"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are driving in rain why should you keep well back from the vehicle in front",
+    "opts": [
+      "in case it changes direction suddenly",
+      "in case its fog lights dazzle you",
+      "in case it stop suddenly"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what can cause hard steering",
+    "opts": [
+      "badly worn tyre",
+      "over inflated tyre",
+      "under inflated tyre"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "motor cyclists usually cause hazard by",
+    "opts": [
+      "speed more than permitted",
+      "passing very close to you by driving in the zig zag manner",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you are waiting at a tjunction a vehicle is coming from the left with right signal flashing you should",
+    "opts": [
+      "accelerate hard and move forward",
+      "move forward slowly",
+      "wait until the vehicle turn to right side"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while you reach a junction with limited visibility you should",
+    "opts": [
+      "look both ways and move carefully",
+      "look at right and move slowly",
+      "move quickly"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you should switch on your hazard warning lights",
+    "opts": [
+      "when you are moving straight",
+      "when your vehicle is parked and the same is causing inconvenience to other road users",
+      "when your vehicle parked at a no parking area"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are driving on a welllit motor way at night you must",
+    "opts": [
+      "use your head light on high beam",
+      "always use your head lights in low beam",
+      "always use hazard light"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "anti lock braking system prevents wheels from locking this avoid tyres to",
+    "opts": [
+      "puncture",
+      "skid",
+      "wear"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while travelling over motor way at night with other vehicles just ahead better the switched on lights should be",
+    "opts": [
+      "hazard warning light",
+      "low beam head light",
+      "high beam head light"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "a cyclist is signalling to turn right and drawn to center of the road you should",
+    "opts": [
+      "over take through left side",
+      "sound horn continually",
+      "overtake through right side only"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "driving at high speed",
+    "opts": [
+      "gives you better fuel efficiency",
+      "take less time for your journey",
+      "reduces time to react to hazard"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while driving avoid",
+    "opts": [
+      "observing traffic rules",
+      "reacting to wrong behaviour of other drivers",
+      "observing the dash board guages"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the continuous yellow line in the centre of the road means",
+    "opts": [
+      "no parking",
+      "do not over take",
+      "stop"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "in this carriage way you can drive",
+    "opts": [
+      "above 50 kmhr",
+      "below 50 kmhr",
+      "up to a maximum legal speed permitted to your vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when you approach a bridge you should",
+    "opts": [
+      "slow down and do not over take",
+      "beware of pedestrians",
+      "switch on the head lights"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when approaching a right hand curve you should keep well to the left to",
+    "opts": [
+      "improve your view of the road",
+      "avoid skid",
+      "to pass the vehicle from behind"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while you are approaching a staggered junction you should",
+    "opts": [
+      "slow the vehicle",
+      "maintain your speed and sound the horn",
+      "use hazard warning light"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "at the blind junction you must stop",
+    "opts": [
+      "only if there is traffic on the main road",
+      "behind the line and move forward slowly as vision improves",
+      "only if you are turning to the right"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you entered a oneway in the opposite direction unknowingly you should",
+    "opts": [
+      "reverse out of the road",
+      "turn back carefully and drive away",
+      "continue to the end of the road"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while driving through a main road another vehicle is reversing from a side road you should",
+    "opts": [
+      "move to the opposite side of the road",
+      "speed up and drive through quickly",
+      "sound your horn and be prepared to stop"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "approaching a cross road the driver of the long vehicle ahead of you signals right and moves to left you should",
+    "opts": [
+      "sound horn and warn the driver",
+      "wait behind the vehicle",
+      "over take on the right hand side"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "basic rule on a two lane high way is",
+    "opts": [
+      "keep to the left lane unless over taking",
+      "keep the lane with the least traffic",
+      "always keep to the right lane at high speed"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you meet an obstruction on your side of the road you should",
+    "opts": [
+      "move on as you have priority",
+      "accelerate to move quickly",
+      "give way to on coming traffic"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the white line along the side of the road",
+    "opts": [
+      "means no parking",
+      "means no overtaking",
+      "edge of carriage way"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the mandatory signs giving orders are mostly in",
+    "opts": [
+      "redblue circles",
+      "red triangles",
+      "base triangles"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "this line means",
+    "opts": [
+      "cross it when ever you feel",
+      "cross it when it is safe and come back after over taking",
+      "not cross it under any circumstances"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "vehicles adjacent to the solid line",
+    "opts": [
+      "can cross line for over taking",
+      "cannot cross for over taking",
+      "cannot stop"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "before you make an u turn you should",
+    "opts": [
+      "select the neutral gear and the indicator",
+      "show the signal for a right turn watch in the rear wiew mirror",
+      "wait for signal to turn red"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while taking u turn in this road you should",
+    "opts": [
+      "move forward since prohibited",
+      "look in the mirror give signal and turn",
+      "show the signal pass the vehicle from the opposite direction and turn"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when you are moving from a parking place you should",
+    "opts": [
+      "use the rear view mirrors check in the blind spot and give signal",
+      "look around the vehicle",
+      "sound horn and move ahead"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when do you stop on a motor way",
+    "opts": [
+      "when ordered by police or if traffic signal is red",
+      "in an emergency or brake down",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you are intending to turn left you should position your vehicle at",
+    "opts": [
+      "the middle lane",
+      "the left hand lane",
+      "on the shoulder of the road"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are in a wrong lane while approaching a busy junction you should",
+    "opts": [
+      "continue in that lane",
+      "stop until other lane is cleared",
+      "show signal and cut across"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when going straight ahead at a round about",
+    "opts": [
+      "indicate right signal and then left signal",
+      "no signals is required",
+      "use hazard warning lamp"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you must not reverse your vehicle",
+    "opts": [
+      "on a busy road",
+      "on a one way road",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when do you reverse from a side road in to a main road",
+    "opts": [
+      "only if both roads are clear and empty",
+      "at any time",
+      "legally not permitted"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when approaching from the rear where two lanes of traffic have stopped at a signal you should",
+    "opts": [
+      "pass all the vehicle and stop in front of them",
+      "stop behind the last vehicle in the appropriate lane",
+      "stop any where"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "rear mirror is slightly curved to",
+    "opts": [
+      "give a wider field of vision",
+      "cover the blind spot totally",
+      "judge the speed of following vehicle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "noise pollution may result in",
+    "opts": [
+      "disturbing mental equilibrium",
+      "disturbing the concentration of the driver",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "air pollution affects",
+    "opts": [
+      "human beings only",
+      "plants and animals only",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "fitment of multi toned horns on a motor vehicle is",
+    "opts": [
+      "permitted only in emergency",
+      "an offence under the law as it causes noise pollution",
+      "for avoiding accident"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "your vehicle pulls to one side while braking you should",
+    "opts": [
+      "change the tyres around",
+      "pump the pedal when braking",
+      "consult your mechanic"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what is the common cause of skidding",
+    "opts": [
+      "bad condition of tyres and road",
+      "error of driver",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while travelling you are dazzled by head lights of on coming vehicle you should",
+    "opts": [
+      "pull down your sun visor",
+      "slow down and stop",
+      "switch on your main beam"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "what is blind spot",
+    "opts": [
+      "an area not seen in your rear view mirrors",
+      "an area not covered by head lights",
+      "an area not covered by the rear view mirror inside your vehicle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while approaching a road under repair you comply the permitted speed limit",
+    "opts": [
+      "during day time and working is going on",
+      "during night time only",
+      "at all times"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "section 185 of mv act pertains to",
+    "opts": [
+      "driving at excessive speed",
+      "drunken driving",
+      "both of the above"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "dangerous driving is",
+    "opts": [
+      "allowed in an emergency situation",
+      "punishable offence under section 184of mv act",
+      "both of the above are correct"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "an accident has just happened and the injured person is lying on the road you should",
+    "opts": [
+      "protect the area and inform the authorities",
+      "protect the area and give first aid to injured",
+      "protect the area give first aid take the injured to the hospital and inform the authorities"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what is the main aim of the first aid",
+    "opts": [
+      "to treat the injury",
+      "to prevent aggravating the injury and its effects",
+      "all of the above"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "how does alcohol affect your driving",
+    "opts": [
+      "it increase your awareness",
+      "it reduce your concentration and attention",
+      "it increase your confidence"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "which of these lights will come after amber at a traffic light",
+    "opts": [
+      "red",
+      "green",
+      "red or greeen"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while driving you start feeling tired or unable to concentrate you should",
+    "opts": [
+      "stop as soon as it is safe to do so and take rest",
+      "switch on the stereo to help you concentrate",
+      "speed up to get your destination sooner"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you are drivng at night what can you do to help you to keep alert",
+    "opts": [
+      "takes proper rest periods at correct intervals",
+      "walk around in fresh air after a rest stop",
+      "both of the above"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are driving a car during a journey you are feeling ill and unable to concentrate what should you do",
+    "opts": [
+      "increase your speed to finish your work earlier",
+      "continue your journey and keep your windows open",
+      "stop in a safe place and if possible seek for medical attention"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "anti lock braking system is designed to",
+    "opts": [
+      "prevent the driving wheel from spinning",
+      "prevent moisture from building up inside the braking system",
+      "prevent wheels from locking up on braking and avoid skidding of the tyres"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what is brake fade",
+    "opts": [
+      "a reduction of air pressure",
+      "smooth progressive braking",
+      "reduction of braking effectiveness"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "to prevent brake fade while descending you should",
+    "opts": [
+      "select neutral for a short distance",
+      "repeatedly pump the brake pedal",
+      "select a suitable higher power gear and apply brakes if only necessary"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when stopping on an uphill gradient one should",
+    "opts": [
+      "hold the vehicle on the clutch",
+      "hold the vehicle on the foot brake",
+      "hold the vehicle applying parking brake after stopping"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you are driving behind a large vehicle how can you improve your view ahead",
+    "opts": [
+      "overtake as soon as you can",
+      "move over to the left",
+      "stay further back"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while driving through a flooded road what should you do",
+    "opts": [
+      "stop the vehicle until the flood stops",
+      "watch flood level guage drive in high torque gear with high acceleration",
+      "drive in high torque gear with low acceleration"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "driving the vehicle in a neutral gear in down hill is dangerous because it affects the",
+    "opts": [
+      "cooling system",
+      "speed governor",
+      "brake system"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what is the benefit of power assisted steering",
+    "opts": [
+      "reduce tyre wear",
+      "assist with braking",
+      "reduce driving effort"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "how can you avoid harsh driving",
+    "opts": [
+      "gently apply the parking brake",
+      "plan and take earlier action in using brake",
+      "slow down by using gears only"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "on which occasions would passengers be most likely to notice weight transfer",
+    "opts": [
+      "braking",
+      "cornering",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "which of the following should you do before a bend round about or corner",
+    "opts": [
+      "select the appropriate gear",
+      "adjust your speed",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "hazard warning lamps may only be used at certain times",
+    "opts": [
+      "for going ahead at a junction",
+      "for slowing down the rear vehicle",
+      "for emergency parking especially on high ways and busy roads"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a laminated safety wind screen glass is one which",
+    "opts": [
+      "will not shatter",
+      "has a plastic layer pasted between dual glasses",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what must you do if your vehicle is involved in an accident",
+    "opts": [
+      "stop at the scene of the accident give first aid to the victim if possible and help him to get medical attention",
+      "drive the vehicle to the nearest police station",
+      "inform the insurance authorities at the earliest"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "your vehicle has hit a parked vehicle the owner of that vehicle could not be traced out at the time you must",
+    "opts": [
+      "drive away from the accident spot and clear the damage at the earliest",
+      "inform the insurance authorities as soon as possible",
+      "inform the police station having jurisdiction over the place in which the accident occurred within 24 hours"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while driving your vehicle on a motor way a front tyre gets burst you should",
+    "opts": [
+      "loosen the grip on the steering wheel",
+      "brake firmly for a stop",
+      "hold the steering wheel firmly and stop safely by using brake"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "motor cyclist are advised to wear type of clothing at night to make them visible to other road users",
+    "opts": [
+      "bright clothing",
+      "dark clothing",
+      "none of this"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "before you open the right side doors on parking you should",
+    "opts": [
+      "ensure that no vehicle is passing by",
+      "quickly open the door and get down",
+      "do not open the right doors and get down through the left only"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "which of the following is most important when loading a vehicle",
+    "opts": [
+      "loading it towards the rear",
+      "loading it towards the front",
+      "spreading the load evenly"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you are driving a tipper vehicle carrying loose dry sand why should you cover this load properly",
+    "opts": [
+      "to stop handling being affective",
+      "to set your rear ward vision",
+      "to prevent sand being blown into the eyes of other road users"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "how many people can you carry over the load carried on a truck",
+    "opts": [
+      "one",
+      "as per permit",
+      "none"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what should be checked first before turning to the left",
+    "opts": [
+      "the right side mirror",
+      "the left side mirror",
+      "look behind over your right shoulders"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are about to move off you should always",
+    "opts": [
+      "using your mirrors look behind and give proper signal",
+      "signal left with indicator and move",
+      "use only the off side mirror and move away quickly"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "at road junction which of the following are most at risk",
+    "opts": [
+      "cyclist and motor cyclist",
+      "pedestrian",
+      "both"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the turning circle of a vehicle is the",
+    "opts": [
+      "number of turns of the steering wheels between locked",
+      "amount by which a vehicle cuts corners",
+      "amount of space needed for the vehicle to turn"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "before braking in wet condition you should make sure as far as possible that",
+    "opts": [
+      "the gear lever is in neutral",
+      "there is no mist or water in your rear view mirror",
+      "your vehicle is traveling slowly in a straight line"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "your vehicle broken down on a motor way you have several passengers on board you should",
+    "opts": [
+      "stop the vehicle on the left side of the road as you can",
+      "move the passengers to the front of your vehicle",
+      "both"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "wiper fitted on the windscreen of a vehicle is",
+    "opts": [
+      "only for rainy season",
+      "for cleaning the wind shield at any season",
+      "as a signal to the on coming vehicle to stop approaching"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "a motor cycle rider observes a signboard which indicates restrictions ends can he travel at a speed of",
+    "opts": [
+      "more than 50 kmph",
+      "maximum speed of the vehicle",
+      "not more than 50kmhr"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "the correct procedure for stopping a vehicle not equipped with anti lock brake system",
+    "opts": [
+      "apply the foot brake firmly in a pumping action until the vehicle has stopped",
+      "apply the foot brake firmly once until the vehicle has been stopped",
+      "apply the foot brake and hand brake until the vehicle has stopped"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you are driving a vehicle fitted with a speed governor you should be careful when",
+    "opts": [
+      "overtaking another vehicle",
+      "cornering",
+      "braking"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "which of the following is a legal requirement for every vehicle",
+    "opts": [
+      "first aid box",
+      "spare wheel",
+      "audio system"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "a driver of a motor car driving behind a long truck can keep a braking distance",
+    "opts": [
+      "12 meters",
+      "25 meters",
+      "safe distance"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "traffic signs includes",
+    "opts": [
+      "all signals and warning sign posts",
+      "direction posts and marking on road",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what are the dangerous substances that can be carried on public service vehicle",
+    "opts": [
+      "explosives",
+      "fuel and lubricant of the vehicles",
+      "safely packed catridge of small arms"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "no driver of a motor vehicle shall sound horn on",
+    "opts": [
+      "highways",
+      "prohibited areas by notification of the authority",
+      "rural roads"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "which of the safety device fitted in light motor vehicle protects the driver from injury",
+    "opts": [
+      "helmet",
+      "seat belt",
+      "none of above"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "basic safety requirements of a two wheeler",
+    "opts": [
+      "rear wheel coversari guard",
+      "crash guard",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "pedestrians should walk on the side of the road",
+    "opts": [
+      "right",
+      "left",
+      "middle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "things to be checked before a long drive",
+    "opts": [
+      "fuel oil brake fluid coolant condition of tyre",
+      "spare wheel tools tension of all drive belts",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "reverse driving is permitted only for",
+    "opts": [
+      "minimum distance required for changing direction",
+      "during night driving",
+      "driving on ghat roads"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "precautions to be followed during parking at night",
+    "opts": [
+      "park out side of the carriage way and use park light and hand brake",
+      "park the vehicle on foot path away from traffic",
+      "use tyre jacky to prevent roling"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "use of lpg as fuel in vehicle",
+    "opts": [
+      "is prohibited by law",
+      "can be used after certification from authorities",
+      "cannot be used even in case of modern lpg inbuilt models"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "using lpg",
+    "opts": [
+      "reduces pollution",
+      "cost effective",
+      "all of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "on roads with defined lanes",
+    "opts": [
+      "use appropriate indicator signal before changing lanes",
+      "lane changing is prohibited by law",
+      "peep and see backwards through the front window before changing lanes"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "towing is permitted only for",
+    "opts": [
+      "mechanically disabled or incompletely assembled motor vehicles",
+      "registered travellers and side cars",
+      "all of the above"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "during night a car driving towards you with high beam on the driver of that car is",
+    "opts": [
+      "driving with bad manners since high beams blind others",
+      "a safe driver since high beam lights up the road",
+      "not obeying law"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when you want to change from one lane to another you should",
+    "opts": [
+      "give proper turn signal",
+      "look through rear view mirror and change lane if it is safe to do",
+      "both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when you are driving in a four lane road the vehicle in front of you is moving slowly and driving in the right lane and the road ahead is clear for overtaking you should",
+    "opts": [
+      "pass the vehicle from the left side",
+      "pass the vehicle from the convenient side",
+      "pass the vehicle from the right hand side after getting signal from the vehicle at the front"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you are moving into the street from a parallel parking space you should",
+    "opts": [
+      "blow horn and pull out slowly",
+      "show signal to other traffic and then move carefully",
+      "proceed with caution after making sure that there is no vehicle in the vicinity that may cause an accident"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while on a main road another vehicle enters from a cross road which vehicle has the right of way",
+    "opts": [
+      "vehicle on the main road",
+      "the vehicle approaching",
+      "none of the cars"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "in lane trafficbefore making a right turn you should be in",
+    "opts": [
+      "any lane",
+      "extreme left lane",
+      "extreme right lane"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "if your vehicle hits a pedestrian you should",
+    "opts": [
+      "identify yourself and leave",
+      "help the person and call an ambulance",
+      "help the injured for medical aid identify yourself and then report to police"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "you should not over take",
+    "opts": [
+      "when the road ahead is not visible",
+      "on straight road",
+      "in rural areas"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "reversing is prohibited in",
+    "opts": [
+      "main road",
+      "in one way",
+      "at t junction"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while driving on wet or slippery road",
+    "opts": [
+      "tyre pressure must be reduced",
+      "avoid sudden braking and acceleration",
+      "vehicle should be driven at high speed"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while driving a motor cycle behind a four wheeler you should",
+    "opts": [
+      "keep the motor cycle in the centre and behind the vehicle ahead",
+      "stay slightly on the right or left of the vehicle",
+      "none of the above"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while driving a motor cycle or an auto rickshaw hand signals can be shown by using",
+    "opts": [
+      "both hands",
+      "right hand only",
+      "left hand only"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while parking the vehicle you should",
+    "opts": [
+      "park the vehicle in such a way that it does not obstruct or make inconvenience to other road users",
+      "parrellel to the kerb",
+      "right angle to the kerb"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "to drive a vehicle with expired insurance one",
+    "opts": [
+      "should drive cautiously to avoid any accident or loss to third party",
+      "should not drive",
+      "may drive if the driver has a valid personal life insurance policy"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "a person affected by a motor vehicle accident can apply for compensation before",
+    "opts": [
+      "rto",
+      "motor accident claims tribunal",
+      "banker of the driver or owner"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the penalty for driving a vehicle under the influence of drugs or alcohol are",
+    "opts": [
+      "imprisonment upto six months fine upto 2000 or both",
+      "strict warning from authorities",
+      "a fine of rs5000"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "before leaving your parked vehicle you should",
+    "opts": [
+      "turn ignition key off",
+      "stop the engine remove key and engage hand brake",
+      "lock the car"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "a motor driving licence issued in a state is valid",
+    "opts": [
+      "throughout india",
+      "throughout the world",
+      "only in the state of issue"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you can hold",
+    "opts": [
+      "a maximum of 3 licence",
+      "only one licence",
+      "any number of licences however each licence authorise only one class of vehicle for driving"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "can you give a motor vehicle for driving to a person who does not have a valid licence",
+    "opts": [
+      "yes since the driver solely is responsible",
+      "no since it is a serious offence",
+      "an offence only if the vehicle involves in an accident"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "whether extra head light can be provided other than the standard head lights",
+    "opts": [
+      "yes adding extra light brightens the road",
+      "no you should not",
+      "can be provided on the bottom part of the vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "driving of a vehicle with the pollution values exceeding the limits",
+    "opts": [
+      "is permitted in emergency",
+      "is an offence under law",
+      "is liable for a strict warning from authorities"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "abrupt braking shall not be resorted to",
+    "opts": [
+      "unless it is absolutely necessary",
+      "on down hill",
+      "on main road"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "attaching or hanging of something on the rear view mirror is",
+    "opts": [
+      "against regulation",
+      "permitted depending upon its size",
+      "permitted if the object does not obstruct the view of the driver"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while passing a procession body of troops or men at work you should",
+    "opts": [
+      "proceed at regular speed",
+      "stop",
+      "proceed with not more than 25 kmhr and carefully"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "to stop a motor cycle",
+    "opts": [
+      "apply rear brakes and after slowing apply front brakes",
+      "apply both front and rear brakes simultaneously",
+      "apply rear brake only"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while travelling together group riding two or more motor cycles can take the position",
+    "opts": [
+      "side by side",
+      "maintain the lane in a staggered position keeping a proper distance between motor cycle",
+      "travel behind each other in a single line"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while approaching a section of road way when there is loose sand or gravel you should",
+    "opts": [
+      "hit the area as fast as possible",
+      "go as slowly as possible",
+      "slow down change to high torque gears before entering"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "you can conserve fuel when you drive the vehicle at",
+    "opts": [
+      "high speeds in high torque gears",
+      "high speed in low torque gears",
+      "a moderate uniform speed of 4555 kmph in top gear"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "exhaust of your vehicle contains",
+    "opts": [
+      "oxygen nitrogen and hydrogen",
+      "carbon dioxide nitrogen and water",
+      "carbon monoxide nitrogen oxide and hydro carbon"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "failed to produce the puc certificate within 7 days of the detection by the inspecting officer will attract",
+    "opts": [
+      "cancellation of driving licence",
+      "suspension of registration certificates",
+      "cancellation of insurance certificates"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "which is the poison gas emitted through the exhaust gas of petrol vehicle",
+    "opts": [
+      "ammonia",
+      "carbon monoxide",
+      "chlorine"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "it is dangerous to drive with baldworn out tyres since",
+    "opts": [
+      "the vehicle pick up speed quickly",
+      "it has little road grip",
+      "it has too much road grip"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "a vehicle with a temporary registration number plate can be used on road",
+    "opts": [
+      "for 30 days",
+      "only for the purpose of registration",
+      "for 6 months"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "over speeding or dangerous driving may",
+    "opts": [
+      "attracts a strict warning for the authorities",
+      "is an offence and is punishable",
+      "attract other road users"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "clutch riding or riding on clutch means",
+    "opts": [
+      "using clutch frequently",
+      "keeping a foot on the clutch pedal",
+      "not using clutch at all"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when a vehicle is approaching with flashing red or blue light you should",
+    "opts": [
+      "keep to the left of the road and slow down",
+      "stop where you are",
+      "ignore the vehicle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "you can open the doors on the traffic sideright side when",
+    "opts": [
+      "traffic is clear",
+      "the car stop completely",
+      "after signalling other cars to side"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "to park in a space where there is room for only one car you should",
+    "opts": [
+      "pull slowly into the parking space",
+      "park carefully into the parking space",
+      "park in front of the space"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when your vehicle skid while driving you should",
+    "opts": [
+      "turn steering both the left and right",
+      "put on the brakes first",
+      "turn the steering wheel in the direction of the car is skidding"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "fitment of a multi toned horn in a vehicle is",
+    "opts": [
+      "allowed",
+      "not recommended since it is a costly alternative",
+      "is against law"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "flashing yellow traffic light means",
+    "opts": [
+      "continue at the same speed",
+      "stop if possible to do so",
+      "slow down and proceed with caution"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when you observe a yellow traffic light glowing in an intersection you should",
+    "opts": [
+      "hurry to cross",
+      "stop at the stop line",
+      "proceed across the intersection with caution"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a flashing red light means",
+    "opts": [
+      "stop and proceed with caution",
+      "slow sign",
+      "yield right of way sign"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when you are approaching a round to which you are about to enter you should",
+    "opts": [
+      "continue into the circular traffic at slow speed",
+      "give way to the vehicles coming from the right direction",
+      "use the outside lane only"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when you approach an intersection and you are in main road without traffic lights police man and traffic signs you should",
+    "opts": [
+      "slow down and be cautious to negotiate the intersection",
+      "come to full stop and proceed with caution",
+      "not change speed if the way is clear"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "emergency vehicles means",
+    "opts": [
+      "road rollers and cranes",
+      "mobile automobile work shop",
+      "ambulance and fire service vehicles"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "drivers should not sound horn",
+    "opts": [
+      "in one way",
+      "on main road",
+      "at silent zone"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "registration numbers should be illuminated by",
+    "opts": [
+      "red light",
+      "white light",
+      "blue light"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "mandatory signs are exhibited in",
+    "opts": [
+      "circular shape except stop and give way signs",
+      "triangular shape",
+      "rectangular shape"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "cautionary signs are exhibited in",
+    "opts": [
+      "circular shape",
+      "triangular shape",
+      "rectangular shape"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "informative signs are exhibited in",
+    "opts": [
+      "circular shape",
+      "triangular shape",
+      "rectangular shape"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a school bus can be identified by",
+    "opts": [
+      "creame yellow paint",
+      "red paint",
+      "green paint"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "while you intend to take a right or left turn the sequence of action which you have to do",
+    "opts": [
+      "gear mirrorsignal",
+      "mirrorgearsignal",
+      "signalgearmirror"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the sequence of operation when your vehicle moves from a stationary position are",
+    "opts": [
+      "mirrorstartgearsignalmove",
+      "startgearmirrorsignalmove",
+      "startmirrorsignalgearmove"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the safe way to stop the vehicle",
+    "opts": [
+      "press clutch and then brake",
+      "press brake and then clutch",
+      "press clutch and brake simultaneously"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "the safest way to negotiate to steep descent",
+    "opts": [
+      "use higher torque gear with brake",
+      "use top gear with brake",
+      "use brake and clutch simultaneously"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "if your vehicle became break down during night",
+    "opts": [
+      "stop use hand brake and exhibit hazardous warning light",
+      "stop and exhibit red light",
+      "leave the vehicle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "when a cow is standing across the road",
+    "opts": [
+      "wait until it clears the road",
+      "pass it from front",
+      "pass it from behind"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "painting olive green in a private motor car is",
+    "opts": [
+      "not permitted",
+      "permitted",
+      "special permission is required"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "for higher power the gear to be used",
+    "opts": [
+      "1st gear",
+      "top gear",
+      "2nd gear"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "abrupt braking by driver",
+    "opts": [
+      "is allowed for safety reason",
+      "is not encouraged",
+      "is allowed in busy roads"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "vehicle with left hand controls",
+    "opts": [
+      "can be used",
+      "cannot be used",
+      "can be used with signalling device only"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "an accident victim can be treated by",
+    "opts": [
+      "only a government hospital doctor",
+      "any registered medical practitioner or doctor",
+      "by the driver"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "while parking your vehicle on a downward gradient in addition to the application of hand brake the gear engaged should be",
+    "opts": [
+      "neutral gear",
+      "first gear",
+      "reverse gear"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while turning to right or left it is more safe if you",
+    "opts": [
+      "use only indicators",
+      "show only hand signal",
+      "use both light indicators and hand signal"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "a driver shall drive in one way",
+    "opts": [
+      "only in the direction specified by the sign board",
+      "reverse direction in emergencies",
+      "both ways on sundays"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "on ghat roads when vehicles approach from the opposite sides the driver travelling down hill shall",
+    "opts": [
+      "drive fast before the opposite vehicle enters",
+      "switch on the head lights and take way",
+      "give preference to the vehicles going up"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when you leave a vehicle in a dangerous position you are inviting action under",
+    "opts": [
+      "section 121",
+      "section 122",
+      "serction 185"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "driving under the influence of drugs or alcohol invites actions under",
+    "opts": [
+      "section 121",
+      "section 125",
+      "section 185"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "section 131 of mv act 1988 lays down the duties of the driver",
+    "opts": [
+      "regarding the limits of weight",
+      "regarding the signal and signalling devices",
+      "regarding the precautions at unguarded railway level crossing"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "maximum speed limit of an ambulance",
+    "opts": [
+      "60 kmhr",
+      "70kmhr",
+      "80kmhr"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "whether audiovisual equipments are permitted in any class of vehicle if so in which class",
+    "opts": [
+      "stage carriage",
+      "contract carriage except ar",
+      "eib"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "under which circumstance you will avoid overtaking",
+    "opts": [
+      "after a curve",
+      "on a curve",
+      "when the visibility ahead is clear"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "which type of parking is more suitable on wide roads",
+    "opts": [
+      "in line",
+      "parallel",
+      "inclined"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "when a pedastrian steps in to a zebra line in front of you to cross the road",
+    "opts": [
+      "stop befor the stop line and treat it as a stop signal",
+      "you have to proceed before him",
+      "sound horn and speed up your vehicle to cross before him"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "using mobile phone while driving can be punished with",
+    "opts": [
+      "a fine of rs 100 only",
+      "disqualify from holding the driving licence under cmvr 2125",
+      "a fine of rs 500 only"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "how many students aged 5 to 12 are permitted to travel in an auto rickshaw",
+    "opts": [
+      "8",
+      "7",
+      "6"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "while driving behind a motor cycle on a badly maintained road you should",
+    "opts": [
+      "continuously blow horn",
+      "over take immediately",
+      "keep safe distance"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "if you are fined for any traffic violation you must feel",
+    "opts": [
+      "proud",
+      "humiliated",
+      "to correct your attitude in future"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "if permitted a free turn can be taken in a junction",
+    "opts": [
+      "while taking a left turn",
+      "while travelling straight",
+      "while taking a right turn"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "seat belts have to be used by",
+    "opts": [
+      "driver only",
+      "front seat passengers only",
+      "both"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "over loading of any kind is",
+    "opts": [
+      "prohibited under law",
+      "if the driver can control the vehicle safely",
+      "allowed if the driver pays the fine"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "not using seat belt can lead to a fine of",
+    "opts": [
+      "rs 250",
+      "rs 50",
+      "rs 100"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "driving by a drunken driver is punishable if the quantity of alcohol in blood",
+    "opts": [
+      "exceeds 30mg100ml of blood",
+      "below 30mg100ml blood",
+      "exceeds 100mg100 ml of blood"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "person sitting or standing by the side of the driver causing inconvenience to control the vehicle",
+    "opts": [
+      "is allowed with the permission of the rto",
+      "is not allowed",
+      "allowed in case of emergency"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "vehicle with left hand steering control shall be used",
+    "opts": [
+      "by displaying a board caution left hand drive",
+      "by using light or mechanical indicator system",
+      "by using both of the above"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "this sign means",
+    "opts": [
+      "road divides",
+      "staggerd junction ahead",
+      "median ahead"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "carrying of load which projects backwards beyond the vehicle is",
+    "opts": [
+      "always permitted",
+      "permitted only to extend upto one meter from the rear end of the vehicle with suitable warning lights or flags",
+      "not permitted"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "how can we overcome the reduction of braking action after water servicing",
+    "opts": [
+      "brakes shall be adjusted by a mechanic",
+      "the vehicle to be withdrawn from the traffic at once",
+      "by operating the brake at several times at a slow driving speed"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "driver driving a vehicle in a public place without a licence is liable for",
+    "opts": [
+      "penalty only",
+      "penalty for the driver and the owner and or seizure of vehicle",
+      "warning"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "in this road you should not",
+    "opts": [
+      "park the vehicle",
+      "slow the vehicle",
+      "overtake another vehicle"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "can we allow any person to travel along with the driver of a tractor",
+    "opts": [
+      "yes",
+      "no",
+      "up to 2 persons are permitted"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "when the visibility becomes very low during the day time in rainy season the driver shall",
+    "opts": [
+      "use head light",
+      "make sure that wiper blades are not old",
+      "none of the above"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "what this road means",
+    "opts": [
+      "lane traffic",
+      "road divides",
+      "one way"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "yellow line means",
+    "opts": [
+      "no parking",
+      "stop line",
+      "do not overtake"
+    ],
+    "ans": 3
+  },
+  {
+    "q": "what these line means",
+    "opts": [
+      "it act as a median",
+      "no parking",
+      "no stopping"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "a flashing yellow at an intersection means",
+    "opts": [
+      "proceed with caution",
+      "stop and proceed",
+      "proceed fast"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "what is this line means",
+    "opts": [
+      "two line traffic",
+      "road divides",
+      "lane traffic"
+    ],
+    "ans": 1
+  },
+  {
+    "q": "the picture shows",
+    "opts": [
+      "tail gating",
+      "safe distance",
+      "follow the vehicle"
+    ],
+    "ans": 2
+  },
+  {
+    "q": "what is indicated by these on the instrument console",
+    "opts": [
+      "warning lamps",
+      "road signs",
+      "hazard lamp"
+    ],
+    "ans": 1
+  }
+]
